@@ -89,7 +89,7 @@
 ### 🏆 Achievements
 - 💻 Solved **600+ DSA problems** on LeetCode using Java
 - ☕ Completed **Advanced Java** — JDBC, Multithreading, Servlets, Networking
-- 🔧 Maintained **15+ GitHub repositories** focused on full-stack & ML projects
+- 🔧 Maintained **25+ GitHub repositories** focused on full-stack & ML projects
 - 🚀 Deployed production apps with **99.5% uptime** using CI/CD pipelines
 ---
  
