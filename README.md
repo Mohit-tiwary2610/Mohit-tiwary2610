@@ -9,7 +9,7 @@
 ### 🚀 About Me
 - 🎓 B.Tech CSE Student at **SMIT, Sikkim** — Graduating 2028
 - 💼 Building scalable web apps & AI-powered solutions
-- ☕ Java-proficient with 200+ DSA problems solved on LeetCode & Codeforce
+- ☕ Java-proficient with 600+ DSA problems solved on LeetCode.
 - 🌐 Portfolio: [mohit-tiwary2610.github.io](https://mohit-tiwary2610.github.io)
 - 📫 Reach me at: **mtiwary982@gmail.com**
 - 📍 Jamshedpur, Jharkhand, India
@@ -87,7 +87,7 @@
 ---
  
 ### 🏆 Achievements
-- 💻 Solved **200+ DSA problems** on LeetCode & Codeforces using Java
+- 💻 Solved **600+ DSA problems** on LeetCode using Java
 - ☕ Completed **Advanced Java** — JDBC, Multithreading, Servlets, Networking
 - 🔧 Maintained **15+ GitHub repositories** focused on full-stack & ML projects
 - 🚀 Deployed production apps with **99.5% uptime** using CI/CD pipelines
